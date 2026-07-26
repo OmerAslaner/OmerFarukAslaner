@@ -1,7 +1,18 @@
+<h1 align="center">Hi there, I'm Ömer! 👋</h1>
+<h3 align="center">MIS Student at Marmara University | Data Analytics & BI Enthusiast</h3>
+
+<p align="center">
+  <a href="https://omerfarukaslaner.com.tr">
+    <img src="https://img.shields.io/badge/Website-omerfarukaslaner.com.tr-blue?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" />
+  </a>
+</p>
+
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=OmerAslaner&show_icons=true&theme=dracula" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmerAslaner&layout=compact&theme=dracula" alt="Top Languages" />
 </div>
+
+<br/>
 
 ### 👨‍💻 About Me
 - 🎓 **Education:** Management Information Systems (MIS) at Marmara University.
