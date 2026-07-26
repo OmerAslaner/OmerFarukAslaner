@@ -29,5 +29,6 @@
 - **Game Development:** Developed and launched a mobile game named **Number Quest** under the company name **m44gaming**, utilizing Next.js, Firebase, and AdMob architecture.
 
 ### 📫 Let's Connect!
-- **LinkedIn:** [LinkedIn Profil Linkini Buraya Yapıştır]
-- **Email:** [E-posta Adresini Buraya Yaz]
+- **LinkedIn:** https://www.linkedin.com/in/%C3%B6mer-faruk-aslaner-ab3860252/
+- **Email:** omar44aslan@gmail.com
+  
