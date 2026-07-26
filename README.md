@@ -1,11 +1,22 @@
-# Hi there, I'm Ömer! 👋
+<h1 align="center">Hi there, I'm Ömer! 👋</h1>
+<h3 align="center">MIS Student at Marmara University | Data Analytics & BI Enthusiast</h3>
 
-I am a Management Information Systems (MIS) student at Marmara University, passionate about extracting insights from data and building impactful digital products.
+<p align="center">
+  <a href="https://omerfarukaslaner.com.tr">
+    <img src="https://img.shields.io/badge/Website-omerfarukaslaner.com.tr-blue?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" />
+  </a>
+</p>
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=OmerAslaner&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmerAslaner&layout=compact&theme=dracula"/>
+</div>
+
+<br/>
 
 ### 👨‍💻 About Me
-- 🎓 **Education:** MIS at Marmara University.
-- 🗣️ **Languages:** Turkish (Native), English (Advanced / C1).
-- 🌍 **Global Mindset:** I spend my summers in the US, which helps me maintain a broad, multicultural perspective in my work.
+- 🎓 **Education:** Management Information Systems (MIS) at Marmara University.
+- 🌍 **Global Mindset:** Spending summers in the US to maintain a broad, multicultural perspective in my work.
 - 💡 **Focus:** Deeply interested in Data Analytics, Statistical Modeling, and Business Intelligence.
 
 ### 🛠️ Tech Stack
@@ -15,8 +26,8 @@ I am a Management Information Systems (MIS) student at Marmara University, passi
 
 ### 🚀 What I'm Proud Of
 - **Data Analytics:** Building statistical forecasting models (like my TÜİK project) and designing comprehensive Power BI dashboards with complex KPIs.
-- **Game Development:** Developed and launched a mobile game named "Number Quest" under the company name **m44gaming**, utilizing Next.js and Firebase architecture.
+- **Game Development:** Developed and launched a mobile game named **Number Quest** under the company name **m44gaming**, utilizing Next.js, Firebase, and AdMob architecture.
 
 ### 📫 Let's Connect!
-- **LinkedIn:** https://www.linkedin.com/in/%C3%B6mer-faruk-aslaner-ab3860252/
-- **Email:** omar44aslan@gmail.com
+- **LinkedIn:** [LinkedIn Profil Linkini Buraya Yapıştır]
+- **Email:** [E-posta Adresini Buraya Yaz]
