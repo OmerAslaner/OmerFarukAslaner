@@ -1,4 +1,4 @@
-# OmerFarukAslaner
+# OmerAslaner
 # Hi there, I'm Ömer! 👋
 
 I am a Management Information Systems (MIS) student at Marmara University, passionate about extracting insights from data and building impactful digital products.
